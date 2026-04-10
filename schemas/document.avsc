@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "DocumentEvent",
+  "namespace": "com.rag.pipeline",
+  "fields": [
+    { "name": "doc_id", "type": "string" },
+    { "name": "content", "type": "string" },
+    { "name": "source", "type": "string" },
+    { "name": "timestamp", "type": "long" }
+  ]
+}
